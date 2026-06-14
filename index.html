@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wisconsin Chess Association — Home</title>
+</head>
+<body>
+<!-- Homepage mockup (inlined for easy local preview) -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.topbar{background:#1e4d2b;color:rgba(255,255,255,0.75);font-size:11px;padding:5px 16px;display:flex;justify-content:space-between;align-items:center}
+.nav{background:var(--color-background-primary);border-bottom:0.5px solid var(--color-border-tertiary);padding:0 16px;height:52px;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:8px}
+.nav-logo{width:34px;height:34px;background:#1e4d2b;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:16px;color:#fff}
+.brand-title{font-size:12px;font-weight:500;color:#1e4d2b;line-height:1.1}
+.brand-sub{font-size:9px;color:var(--color-text-secondary);letter-spacing:0.06em;text-transform:uppercase}
+.nl{padding:4px 9px;font-size:11px;font-weight:500;color:var(--color-text-secondary);border-radius:4px}
+.nl.active{color:#1e4d2b;background:#e8f0ea}
+.nav-btn{padding:5px 12px;border-radius:5px;border:0.5px solid #1e4d2b;color:#1e4d2b;font-size:10px;font-weight:500;background:transparent}
+.announce{background:#c9a84c;color:#2a1a00;font-size:10px;font-weight:500;padding:5px 16px;text-align:center}
+.hero{background:#1e4d2b;padding:40px 16px 32px;position:relative;overflow:hidden}
+.hero-bg{position:absolute;right:-1%;bottom:-10%;font-size:180px;opacity:0.05;pointer-events:none;line-height:1;color:#fff}
+.hero-inner{display:grid;grid-template-columns:1fr 200px;gap:24px;align-items:start;position:relative;z-index:1}
+.eyebrow{font-size:9px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#e8c96e;margin-bottom:8px}
+.hero-title{font-size:28px;font-weight:500;color:#fff;line-height:1.1;margin-bottom:10px;letter-spacing:-0.02em}
+.hero-title span{color:#e8c96e}
+.hero-desc{font-size:12px;color:rgba(255,255,255,0.65);line-height:1.65;margin-bottom:16px;max-width:340px}
+.hero-btns{display:flex;gap:8px}
+.btn-gold{padding:7px 14px;background:#c9a84c;border-radius:5px;font-size:10px;font-weight:500;color:#1a0e00;cursor:pointer;border:none;display:inline-block}
+.btn-ow{padding:7px 14px;background:transparent;border-radius:5px;font-size:10px;font-weight:500;color:rgba(255,255,255,0.8);cursor:pointer;border:0.5px solid rgba(255,255,255,0.3)}
+.hero-stats{display:flex;gap:24px;margin-top:20px;padding-top:16px;border-top:0.5px solid rgba(255,255,255,0.12)}
+.sv{font-size:18px;font-weight:500;color:#e8c96e;line-height:1}
+.sl{font-size:9px;color:rgba(255,255,255,0.45);margin-top:2px;text-transform:uppercase;letter-spacing:0.06em}
+.hcard{background:rgba(255,255,255,0.07);border:0.5px solid rgba(255,255,255,0.12);border-radius:10px;padding:12px;color:#fff;margin-bottom:8px}
+.cey{font-size:8px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#e8c96e;margin-bottom:8px}
+.ei{display:flex;gap:8px;padding:6px 0;border-bottom:0.5px solid rgba(255,255,255,0.07)}
+.ei:last-of-type{border-bottom:none;padding-bottom:0}
+.ed{width:34px;text-align:center;background:rgba(201,168,76,0.15);border-radius:4px;padding:3px;flex-shrink:0}
+.em{font-size:7px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:#e8c96e}
+.edy{font-size:14px;font-weight:500;color:#fff;line-height:1}
+.en{font-size:10px;font-weight:500;line-height:1.3;margin-bottom:1px}
+.emt{font-size:8.5px;color:rgba(255,255,255,0.45)}
+.sec{padding:28px 16px;background:var(--color-background-primary)}
+.ftr{background:#1e1c18;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.ft{font-size:9px;color:rgba(255,255,255,0.35)}
+</style>
+<div>
+<h2 class="sr-only">Wisconsin Chess Association homepage mockup</h2>
+<div class="topbar">
+  <span id="site-title">Wisconsin Chess Association — USCF Affiliate</span>
+  <span style="display:flex;gap:16px"><span id="site-email">info@wischess.org</span><span>Facebook</span><span>US Chess</span><span>Member Login</span></span>
+</div>
+<div class="announce">State Championship Registration Now Open — Early Bird Deadline June 15th. <span style="text-decoration:underline;cursor:pointer">Register Now »</span></div>
+<div class="nav">
+  <div class="nav-brand">
+    <div class="nav-logo">&#9823;</div>
+    <div><div class="brand-title">Wisconsin Chess</div><div class="brand-sub">Association</div></div>
+  </div>
+  <div style="display:flex;gap:2px">
+    <a class="nl active" href="index.html">Home</a>
+    <a class="nl" href="events.html">Events</a>
+    <a class="nl" href="wi-tour.html">WI Tour</a>
+    <a class="nl" href="news.html">News</a>
+    <a class="nl" href="clubs.html">Clubs</a>
+    <a class="nl" href="board.html">Board</a>
+    <a class="nl" href="resources.html">Resources</a>
+  </div>
+  <div class="nav-btn">Register for Event</div>
+</div>
+<div class="hero">
+  <div class="hero-bg">&#9823;</div>
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">&#11041; Wisconsin Chess Association</div>
+      <div class="hero-title">Chess is Alive<br>in <span>Wisconsin</span></div>
+      <div class="hero-desc">The WCA connects players and clubs across the state. Find tournaments, track WI Tour standings, and connect with your local chess community.</div>
+      <div class="hero-btns">
+        <div class="btn-gold">View Event Calendar</div>
+        <div class="btn-ow">WI Tour Standings</div>
+      </div>
+      <div class="hero-stats">
+        <div><div class="sv" id="stat-members">—</div><div class="sl">Rated Members</div></div>
+        <div><div class="sv" id="stat-clubs">—</div><div class="sl">Active Clubs</div></div>
+        <div><div class="sv" id="stat-events">—</div><div class="sl">Annual Events</div></div>
+        <div><div class="sv">1946</div><div class="sl">Est.</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="hcard" id="upcoming-card">
+        <div class="cey">Upcoming Events</div>
+        <!-- populated by content.js -->
+      </div>
+      <div class="hcard" style="margin-bottom:0">
+        <div class="cey">WI Tour Leader</div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <div id="leader-avatar" style="width:36px;height:36px;border-radius:50%;background:rgba(201,168,76,0.2);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#e8c96e;flex-shrink:0">MJ</div>
+          <div style="flex:1"><div id="leader-name" style="font-size:10px;font-weight:500">—</div><div id="leader-club" style="font-size:8.5px;color:rgba(255,255,255,0.45)">—</div></div>
+          <div style="text-align:right"><div id="leader-pts" style="font-size:16px;font-weight:500;color:#e8c96e;font-family:var(--font-mono)">—</div><div style="font-size:7.5px;color:rgba(255,255,255,0.35);text-transform:uppercase;letter-spacing:0.05em">pts</div></div>
+        </div>
+        <div style="margin-top:8px;font-size:8.5px;font-weight:500;color:#e8c96e">Full Standings →</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="sec">
+  <div style="padding:28px 16px"><div style="font-size:17px;font-weight:500;margin-bottom:12px">News & Articles</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+      <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:10px;padding:10px">News 1</div>
+      <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:10px;padding:10px">News 2</div>
+      <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:10px;padding:10px">News 3</div>
+    </div>
+  </div>
+</div>
+<div class="ftr">
+  <span class="ft">© 2025 Wisconsin Chess Association — wischess.org</span>
+  <span class="ft">USCF Affiliate <span id="affiliate-id">WI-001</span></span>
+</div>
+</div>
+
+<!-- Load the data file and a small bootstrap script to demonstrate JS is working -->
+<script src="content.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', ()=>{
+  if (!window.WCA_DATA) {
+    console.warn('WCA_DATA not found');
+    return;
+  }
+  // Populate header and stats
+  document.getElementById('site-title').textContent = WCA_DATA.site.name + ' — USCF Affiliate ' + WCA_DATA.site.uscfAffiliateId;
+  document.getElementById('site-email').textContent = WCA_DATA.site.email;
+  document.getElementById('affiliate-id').textContent = WCA_DATA.site.uscfAffiliateId;
+  document.getElementById('stat-members').textContent = (WCA_DATA.clubs.reduce((s,c)=>s+c.members,0) || '—');
+  document.getElementById('stat-clubs').textContent = WCA_DATA.clubs.length;
+  document.getElementById('stat-events').textContent = WCA_DATA.events.length;
+
+  // Upcoming events (first 3 future events)
+  const upcoming = WCA_DATA.events.filter(e=> e.date && new Date(e.date) >= new Date()).slice(0,3);
+  const card = document.getElementById('upcoming-card');
+  if (card) {
+    const html = upcoming.map(e=>{
+      const d = new Date(e.date);
+      const mo = d.toLocaleString('en-US',{month:'short'}).toUpperCase();
+      const dy = d.getDate();
+      return `<div class="ei"><div class="ed"><div class="em">${mo}</div><div class="edy">${dy}</div></div><div><div class="en">${e.title}</div><div class="emt">${e.city} · ${e.timeControl || ''}</div></div></div>`
+    }).join('');
+    card.innerHTML = '<div class="cey">Upcoming Events</div>' + (html || '<div class="ei">No upcoming events</div>') + '<div style="margin-top:8px;font-size:8.5px;font-weight:500;color:#e8c96e">View Full Calendar →</div>';
+  }
+
+  // Leader (top of tourStandings)
+  if (WCA_DATA.tourStandings && WCA_DATA.tourStandings.length) {
+    const leader = WCA_DATA.tourStandings[0];
+    document.getElementById('leader-name').textContent = leader.name;
+    document.getElementById('leader-club').textContent = leader.club;
+    document.getElementById('leader-pts').textContent = leader.points;
+    document.getElementById('leader-avatar').textContent = leader.initials || leader.name.split(' ').map(n=>n[0]).slice(0,2).join('');
+  }
+
+  console.log('WCA_DATA loaded —', WCA_DATA.site.name);
+});
+</script>
+</body>
+</html>
